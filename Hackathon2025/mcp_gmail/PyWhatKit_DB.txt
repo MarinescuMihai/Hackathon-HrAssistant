@@ -1,0 +1,60 @@
+Date: 17/7/2025
+Time: 23:6
+Phone Number: +40786410705
+Message: Yuppy
+--------------------
+Date: 17/7/2025
+Time: 23:8
+Phone Number: +40786410705
+Message: Yuppy
+--------------------
+Date: 17/7/2025
+Time: 23:9
+Phone Number: +40786410705
+Message: This is a test
+--------------------
+Date: 17/7/2025
+Time: 23:10
+Phone Number: +40786410705
+Message: This is a test
+--------------------
+Date: 17/7/2025
+Time: 23:11
+Phone Number: +40786410705
+Message: This is a test
+--------------------
+Date: 17/7/2025
+Time: 23:12
+Phone Number: +40786410705
+Message: This is a test 23
+--------------------
+Date: 18/7/2025
+Time: 9:3
+Phone Number: +40786410705
+Message: Doi bani fac cat trei bani
+--------------------
+Date: 18/7/2025
+Time: 9:9
+Phone Number: +40786410705
+Message: A fost creat un formular de delegație pentru Calin Andrei. Formularul este disponibil în format PDF. Pentru detalii, vă rugăm să ne contactați.
+--------------------
+Date: 18/7/2025
+Time: 9:14
+Phone Number: +40786410705
+Message: A fost generat un formular de delegatie pentru Calin Andrei. Link document: http://localhost:9000/file/delegate_document-1752819256085.pdf
+--------------------
+Date: 18/7/2025
+Time: 9:25
+Phone Number: +40786410705
+Message: A fost generat și urmează a fi trimis un formular de delegație pentru Calin Andrei. Documentul va fi transmis și pe email, atașat mesajului oficial.
+--------------------
+Date: 18/7/2025
+Time: 12:25
+Phone Number: +40786410705
+Message: A fost generata o delegatie in numele tau. Vei primi formularul pe email. Te rugam sa il verifici si sa anunti daca sunt necesare modificari.
+--------------------
+Date: 18/7/2025
+Time: 12:41
+Phone Number: +40786410705
+Message: Merge ok!
+--------------------
